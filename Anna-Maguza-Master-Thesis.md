@@ -24,13 +24,13 @@ After the creation of anndata file, the quality metrics were calculated and visu
 Additionally, as data also contains normal control samples, therefore we have also visualized only tumour sample quality metrics.
 ![Khaliq-2022-only-tumor](https://user-images.githubusercontent.com/103033237/195305541-b686b24c-ff72-44ea-8c5f-58bf466faae8.png)
 
-We have checked all quality metrics by samples.
+We have checked all quality metrics by samples (only tumor samples).
 ![Khaliq-2022-QC-by-sample-only-tumor](https://user-images.githubusercontent.com/103033237/195309698-1f9b87c5-34e0-4b79-9b7d-a02e71132a0e.png)
 
-We have checked all quality metrics by location.
+We have checked all quality metrics by location (only tumor samples).
 ![Khaliq-2022-QC-only-tumor-by-location](https://user-images.githubusercontent.com/103033237/195310373-30dce8d7-45c3-452e-a163-e1f179a1c1d2.png)
 
-We have checked all quality metrics by MSI status.
+We have checked all quality metrics by MSI status (only tumor samples).
 ![Khaliq-2022-QC-by-MSI-status](https://user-images.githubusercontent.com/103033237/195310831-e21c5a1f-c8a7-4d14-9e05-147531dd4e96.png)
 
 
