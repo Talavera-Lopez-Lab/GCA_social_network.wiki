@@ -1,10 +1,10 @@
-# This Wiki page describes the first steps of the Khaliq-2022 data processing
+##### This Wiki page describes the first steps of the Khaliq-2022 data processing
 
-### Author - Anna Maguza
+##### Author - Anna Maguza
 
-### Location - ICB, Helmholtz Zentrum Munich
+##### Location - ICB, Helmholtz Zentrum Munich
 
-### Date - 12th of October 2022
+##### Date - 12th of October 2022
 
 The raw data was found in the paper [Refining colorectal cancer classification and clinical stratification through a single-cell atlas](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-022-02677-z#Abs1) Khaliq 2022 and downloaded from [this link.](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200997)
 
