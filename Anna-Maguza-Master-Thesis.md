@@ -55,3 +55,10 @@ Comparing observed doublets VS simulates doublets
 
 ![Khaliq-2022-doublet-score-UMAP](https://user-images.githubusercontent.com/103033237/195996601-f68bc521-a44b-4e74-a5d5-dcc9bfde8274.png)
 UMAP with doublets 
+
+#### Cell-Cycle Scoring and Regression
+
+We have identified cells that are going through the S and G2M phases of the cell cycle using score_genes_cell_cycle function in scanpy and list of genes from regev_lab_cell_cycle_genes.txt 
+![Khaliq-2022-cell-cycle-score](https://user-images.githubusercontent.com/103033237/195999664-1d4a6fcf-4e02-480b-b407-4ac4b9f03b01.png)
+
+
