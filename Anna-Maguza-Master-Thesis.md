@@ -33,6 +33,10 @@ We have checked all quality metrics by location (only tumor samples).
 We have checked all quality metrics by MSI status (only tumor samples).
 ![Khaliq-2022-QC-by-MSI-status](https://user-images.githubusercontent.com/103033237/195310831-e21c5a1f-c8a7-4d14-9e05-147531dd4e96.png)
 
+Running UMAP to check on the correlations between QC metrics and samples:
+![Khaliq-uncorrected-UMAp](https://user-images.githubusercontent.com/103033237/195997203-f7558fb6-2bc9-455d-a3e0-bc16961834e1.png)
+
+
 #### Doublets identification with scrublet
 
 We have checked the dataset on doublets presence with a scrublet package. The scrublet package simulated doublets in the Khaliq-2022 dataset and revealed such details:
