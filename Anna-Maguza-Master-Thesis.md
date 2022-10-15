@@ -33,4 +33,21 @@ We have checked all quality metrics by location (only tumor samples).
 We have checked all quality metrics by MSI status (only tumor samples).
 ![Khaliq-2022-QC-by-MSI-status](https://user-images.githubusercontent.com/103033237/195310831-e21c5a1f-c8a7-4d14-9e05-147531dd4e96.png)
 
+#### Doublets identification with scrublet
 
+We have checked the dataset on doublets presence with a scrublet package. The scrublet package simulated doublets in the Khaliq-2022 dataset and revealed such details:
+Automatically set threshold at doublet score = 0.53
+Detected doublet rate = 0.4%
+Estimated detectable doublet fraction = 17.2%
+Overall doublet rate:
+	Expected   = 10.0%
+	Estimated  = 2.5%
+
+![Khaliq-2022-doublets](https://user-images.githubusercontent.com/103033237/195996555-c16f14e2-30b7-471b-9370-0c20b65e0432.png)
+Histogram comparing observed doublets VS simulates doublets
+
+![Khaliq-2022-scrublet](https://user-images.githubusercontent.com/103033237/195996591-4db0980f-8c08-4d4b-bf71-7d843e132ab0.png)
+Comparing observed doublets VS simulates doublets
+
+![Khaliq-2022-doublet-score-UMAP](https://user-images.githubusercontent.com/103033237/195996601-f68bc521-a44b-4e74-a5d5-dcc9bfde8274.png)
+UMAP with doublets 
