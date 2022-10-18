@@ -24,7 +24,7 @@ After filtering out unwanted data, we calculated and visualised Quality Check me
 ![Normal-QC](https://user-images.githubusercontent.com/103033237/196389878-c6f41c60-be4c-4167-b7de-d70e759d9d2a.png)
 
 We have also calculated and visualised QC metrics by condition.
-![QC-Normal-by-diagnosis](https://user-images.githubusercontent.com/103033237/196390122-135e71fd-ef1b-4c3e-87e8-85cbe3ce0ced.png)
+![Normal-QC-by-region](https://user-images.githubusercontent.com/103033237/196398330-e7e92bd4-be41-4ea0-b5b5-0441ec6a0ed3.png)
 
 QC metrics by samples:
 ![Control-QC-n_genes_by_counts](https://user-images.githubusercontent.com/103033237/196390546-016b731e-96ed-4f7a-b9f6-be80b9313417.png)
