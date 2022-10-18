@@ -36,4 +36,11 @@ QC metrics by intestine region:
 
 QC analysis revealed that data should be cleaned. There are too many mito genes, especially in adult samples. And there also are too much variability across samples.
 
+#### Filtering
+
+The first filtering step was to filter by gene number. We filtered out cells with more than 4000 genes and less than 200. Our dataset, before filtering, had 381,967 cells, and after filtering by gene number, it had 361,296 cells.
+
+QC of filtered by gene data
+![Normal-filtered-by-gene](https://user-images.githubusercontent.com/103033237/196415409-8f1b4ebc-082c-438d-8675-a6cd8c85a17d.png)
+
  
