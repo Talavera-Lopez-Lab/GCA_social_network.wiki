@@ -1,5 +1,3 @@
-# Khaliq 2022 data preprocessing
-
 #### General Info
 
 This Wiki page describes the first steps of the Khaliq-2022 data processing
