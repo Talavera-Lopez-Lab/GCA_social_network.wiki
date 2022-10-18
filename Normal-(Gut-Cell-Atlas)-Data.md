@@ -43,4 +43,14 @@ The first filtering step was to filter by gene number. We filtered out cells wit
 QC of filtered by gene data
 ![Normal-filtered-by-gene](https://user-images.githubusercontent.com/103033237/196415409-8f1b4ebc-082c-438d-8675-a6cd8c85a17d.png)
 
- 
+QC of filtered by gene data, visualization by condition
+![Normal-filtered-by-gene-diagnosis](https://user-images.githubusercontent.com/103033237/196417611-943d4432-4e02-4ab6-aa5a-2b038cf0fb11.png)
+
+QC of filtered by gene data, visualization by intestine region 
+![Normal-filtered-by-gene-region](https://user-images.githubusercontent.com/103033237/196417508-2484ba24-cbb2-4823-bb4c-124297ea4fdb.png)
+
+ QC of filtered by gene data, visualization by samples:
+![Normal-filtered-by-gene-by-samples-genes](https://user-images.githubusercontent.com/103033237/196418606-b822d0c4-f5f6-4f49-bfce-884157bfb8b2.png)
+![Normal-filtered-by-gene-by-samples-counts](https://user-images.githubusercontent.com/103033237/196418634-2b191682-e94e-4e1d-af30-008dcfaab1c4.png)
+![Normal-filtered-by-gene-by-samples-mito](https://user-images.githubusercontent.com/103033237/196418645-37ceb3e8-7f2c-477f-b164-e6e3e5d845ed.png)
+![Normal-filtered-by-gene-by-samples-ribo](https://user-images.githubusercontent.com/103033237/196418672-b87e3395-9274-476f-b669-ac4bceb0138c.png)
