@@ -34,5 +34,6 @@ QC metrics by samples:
 QC metrics by intestine region:
 ![Normal-QC-by-region](https://user-images.githubusercontent.com/103033237/196390791-b55f4e06-e55a-4539-b27e-714b3c06a6c7.png)
 
+QC analysis revealed that data should be cleaned. There are too many mito genes, especially in adult samples. And there also are too much variability across samples.
 
  
