@@ -1,0 +1,38 @@
+#### General Info
+
+This Wiki page describes the first steps of the Gut Cell Atlas data processing
+
+Author - Anna Maguza
+
+Location - ICB, Helmholtz Zentrum Munich
+
+Date - 18th of October 2022
+
+#### Data Source
+
+The raw data can be downloaded from Gut Cell Atlas [at this link](https://www.gutcellatlas.org/#datasets)
+
+The data was downloaded as anndata file. 
+
+#### Filtering unwanted data
+
+Prior quality check, we filtered out Pediatric Crohn's Disease samples and lymph node samples.
+
+#### Data Quality Check
+
+After filtering out unwanted data, we calculated and visualised Quality Check metrics.
+![Normal-QC](https://user-images.githubusercontent.com/103033237/196389878-c6f41c60-be4c-4167-b7de-d70e759d9d2a.png)
+
+We have also calculated and visualised QC metrics by condition.
+![QC-Normal-by-diagnosis](https://user-images.githubusercontent.com/103033237/196390122-135e71fd-ef1b-4c3e-87e8-85cbe3ce0ced.png)
+
+QC metrics by samples:
+![Control-QC-n_genes_by_counts](https://user-images.githubusercontent.com/103033237/196390546-016b731e-96ed-4f7a-b9f6-be80b9313417.png)
+![Normal-QC-total-counts](https://user-images.githubusercontent.com/103033237/196390564-8ae509e1-61a4-449a-8de2-c3f9a78cbe53.png)
+![Normal-QC-mito](https://user-images.githubusercontent.com/103033237/196390597-d8d586bb-6be4-4fa5-a984-a09fd8a62cad.png)
+![Normal-QC-ribo](https://user-images.githubusercontent.com/103033237/196390624-02dd2e48-8c74-49b6-a403-d5502f19fc55.png)
+QC metrics by intestine region:
+![Normal-QC-by-region](https://user-images.githubusercontent.com/103033237/196390791-b55f4e06-e55a-4539-b27e-714b3c06a6c7.png)
+
+
+ 
