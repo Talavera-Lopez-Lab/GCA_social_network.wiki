@@ -59,4 +59,9 @@ UMAP with doublets
 We have identified cells that are going through the S and G2M phases of the cell cycle using score_genes_cell_cycle function in scanpy and list of genes from regev_lab_cell_cycle_genes.txt 
 ![Khaliq-2022-cell-cycle-score](https://user-images.githubusercontent.com/103033237/195999664-1d4a6fcf-4e02-480b-b407-4ac4b9f03b01.png)
 
+#### Sex covariates
+We have identified sex covariates in our dataset:
+![Khaliq-22-sex-cov](https://user-images.githubusercontent.com/103033237/198560080-60214c62-4637-4f4f-a4d9-812d616dce53.png)
+
+![Khaliq-2022-sex-cov](https://user-images.githubusercontent.com/103033237/198560102-5dc89ff2-f1d4-4395-8e96-9223ba6491d3.png)
 
