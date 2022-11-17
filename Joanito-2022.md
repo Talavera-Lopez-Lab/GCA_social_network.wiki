@@ -90,7 +90,7 @@ Elapsed time: 1149.6 seconds
 ![Joanito-scrublet](https://user-images.githubusercontent.com/103033237/202479724-f630d0d4-4ca3-4e38-be6b-eabaac2de8ff.png)
 Histogram comparing observed doublets VS simulates doublets
 
-![Joanito-filtered-by-counts(20K)](https://user-images.githubusercontent.com/103033237/202479833-f3adca9d-1a1c-485c-a36f-c05b69d01b99.png)
+![Joanito_scrublet-2](https://user-images.githubusercontent.com/103033237/202480713-54637b10-463f-4121-8183-e61d3daa90eb.png)
 Comparing observed doublets VS simulates doublets
 
 ![Joanito-scrublet-umap](https://user-images.githubusercontent.com/103033237/202479908-e2eee010-de25-4c51-82c8-b02122f797d7.png)
