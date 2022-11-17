@@ -69,6 +69,7 @@ UMAP by cell type:
 ![Joanito-UMAP-cells](https://user-images.githubusercontent.com/103033237/202478707-32c0cb93-40b5-425c-b83c-f7ed0ba901ec.png)
 
 UMAP by other parameters:
+
 <img width="660" alt="Screenshot 2022-11-17 at 15 53 00" src="https://user-images.githubusercontent.com/103033237/202479024-f66bcf16-9f9b-4f42-8c01-b054e21e39a5.png">
 
 <img width="733" alt="Screenshot 2022-11-17 at 15 53 21" src="https://user-images.githubusercontent.com/103033237/202479133-f994da87-3f27-4e38-adc6-cf15bf1507d5.png">
@@ -101,7 +102,3 @@ We have identified cells that are going through the S and G2M phases of the cell
 ![Joanito_S-score](https://user-images.githubusercontent.com/103033237/202480073-2ddd1e94-1ceb-431a-af2f-ee5c895bab74.png)
 ![Joanito-G2M-score](https://user-images.githubusercontent.com/103033237/202480104-7c953b9b-f973-42de-839e-f55a2890fd90.png)
 
-#### Sex covariates
-We have identified sex covariates in our dataset:
-![Joanito-2022-sex-cov](https://user-images.githubusercontent.com/103033237/202480334-22430c3a-0a0b-4bc9-9d09-2ccb398cee06.png)
-![Joanito-22-sex-cov](https://user-images.githubusercontent.com/103033237/202480352-d0994540-fe32-448b-85f6-b8da03b695a9.png)
