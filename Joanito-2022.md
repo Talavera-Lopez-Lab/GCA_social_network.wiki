@@ -12,7 +12,7 @@ Date - 25th of October 2022
 
 The raw data was found in the paper [Joanito-2022]( https://www.nature.com/articles/s41588-022-01100-4) and then requested from itan.lab.sg@gmail.com and downloaded from the Synapse archive from [this link.](https://www.synapse.org/#!Synapse:syn26844071/wiki/615389).
 
-The data was downloaded in the 5ha format and CSV metadata. The first step was to create an anndata file. The anndata file will be uploaded to the Helmholtz Cluster.
+The data was downloaded in the 5ha format and CSV metadata. The first step was to create an anndata file. The anndata file will be uploaded to the Helmholtz Cluster in the folder /lustre/groups/talaveralopez/Colorectal_cancer/Anndata/Joanito-2022
 
 #### Basic Quality Check
 
