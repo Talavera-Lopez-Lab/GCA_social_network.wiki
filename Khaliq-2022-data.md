@@ -12,7 +12,7 @@ Date - 12th of October 2022
 
 The raw data was found in the paper [Refining colorectal cancer classification and clinical stratification through a single-cell atlas](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-022-02677-z#Abs1) Khaliq 2022 and downloaded from [this link.](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200997)
 
-The data was downloaded in the format of UMIs countmatrix and metadata, so the first step was to create an anndata file. The anndata file will be uploaded to the Helmholtz Cluster.
+The data was downloaded in the format of UMIs countmatrix and metadata, so the first step was to create an anndata file. The anndata file will be uploaded to the Helmholtz Cluster in the folder /lustre/groups/talaveralopez/Colorectal_cancer/Anndata/Khaliq-2022
 
 #### Data Quality Check
 
