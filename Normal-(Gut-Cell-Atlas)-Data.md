@@ -14,6 +14,9 @@ The raw data can be downloaded from Gut Cell Atlas [at this link](https://www.gu
 
 The data was downloaded as anndata file. 
 
+The data was uploaded on the Helmholtz cluster in the folder /lustre/groups/talaveralopez/Colorectal_cancer/Anndata/Gut_cell_atlas_raw.h5ad
+
+
 #### Filtering unwanted data
 
 Prior quality check, we filtered out Pediatric Crohn's Disease samples and lymph node samples.
