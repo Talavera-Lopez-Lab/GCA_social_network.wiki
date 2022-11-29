@@ -80,6 +80,24 @@ scnym.api.scnym_api(
 
 ## Model's results
 UMAP with both datasets that contain: a) labels predicted by scNym, b) scNym confidence, c) initial cell types from Gut Cell Atlas, d) reference and query objects, e) initial cell types from Joanito data (to check the scNym prediction)
-![3donors_to_joanito_umap2](https://user-images.githubusercontent.com/103033237/204667796-0fa06faf-8742-4b39-a418-93031ec8414e.png)
+![3donors_to_joanito_umap2](https://user-images.githubusercontent.com/103033237/204667796-0fa06faf-8742-4b39-a418-93031ec8414e.png)  
+
+Cell types predicted by scNym (both objects):   
+Epithelial      191842   
+Plasma cells     25127   
+Mesenchymal       9426   
+Myeloid           5227   
+Endothelial       2327   
+Neuronal             8   
+B cells              2   
+
+Cell types predicted by scNym (only query objects):   
+Epithelial      121967  
+Plasma cells     13638  
+Mesenchymal       8327  
+Myeloid           5106  
+Endothelial       1526  
+Neuronal             7 
 
 
+ 
