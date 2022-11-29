@@ -32,15 +32,15 @@ Cell types in each donor separately
 Cell types in each donor separately (stacked plot)
 ![Cell_types_by_donors_stacked](https://user-images.githubusercontent.com/103033237/204663913-02b48fda-12c1-4f18-a630-d76a4d1aaf9d.png)
 
-Cell types in the three chosen donors:
+Cell types in the three chosen donors:  
 Epithelial      59661   
-Plasma cells    12903
-Mesenchymal      4420
-Endothelial      3697
-Myeloid          1299
-T cells           682
-B cells           543
-Neuronal          183
+Plasma cells    12903   
+Mesenchymal      4420  
+Endothelial      3697  
+Myeloid          1299   
+T cells           682  
+B cells           543  
+Neuronal          183  
 
 ## Preparation of Joanito Data
 Joanito data were first filtered by such parameters:
@@ -58,25 +58,25 @@ Joanito data were first filtered by such parameters:
 
 ## Model training and prediction
 
-The model was trained with such parameters:
-scnym.api.scnym_api(
-    adata = REF_QUERY,
-    task = 'train',
-    groupby = 'cell_states',
-    domain_groupby='domain_label',
-    out_path = 'path',
-    config = 'new_identity_discovery',
-)
+The model was trained with such parameters:  
+scnym.api.scnym_api(  
+    adata = REF_QUERY,  
+    task = 'train',  
+    groupby = 'cell_states',  
+    domain_groupby='domain_label',  
+    out_path = 'path',  
+    config = 'new_identity_discovery',  
+)  
 
-The labels prediction was performed with such parameters:
-scnym.api.scnym_api(
-    adata=REF_QUERY,
-    task='predict',
-    key_added='scNym',
-    trained_model='path',
-    out_path='path/.scnym_output',
-    config='new_identity_discovery',
-)
+The labels prediction was performed with such parameters:  
+scnym.api.scnym_api(  
+    adata=REF_QUERY,  
+    task='predict',  
+    key_added='scNym',  
+    trained_model='path',  
+    out_path='path/.scnym_output',  
+    config='new_identity_discovery',  
+)  
 
 ## Model's results
 UMAP with both datasets that contain: a) labels predicted by scNym, b) scNym confidence, c) initial cell types from Gut Cell Atlas, d) reference and query objects, e) initial cell types from Joanito data (to check the scNym prediction)
