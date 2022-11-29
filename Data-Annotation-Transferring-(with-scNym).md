@@ -33,7 +33,7 @@ Cell types in each donor separately (stacked plot)
 ![Cell_types_by_donors_stacked](https://user-images.githubusercontent.com/103033237/204663913-02b48fda-12c1-4f18-a630-d76a4d1aaf9d.png)
 
 Cell types in the three chosen donors:
-Epithelial      59661
+/Epithelial      59661
 Plasma cells    12903
 Mesenchymal      4420
 Endothelial      3697
