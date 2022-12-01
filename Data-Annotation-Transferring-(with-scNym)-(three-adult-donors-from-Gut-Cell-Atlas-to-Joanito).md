@@ -7,12 +7,7 @@ Location - ICB, Helmholtz Zentrum Munich
 
 Date - 29th of November 2022
 
-This Wiki page contains two sections: 
-* Transferring annotation from three random adult donors from the Gut Cell Atlas dataset to Joanito-2022 colorectal cancer data
-* Transferring annotation of all donors from the Gut Cell Atlas dataset to Joanito-2022 colorectal cancer data
-
-# Three donors
-Transferring annotation from three random adult donors from the Gut Cell Atlas dataset to Joanito-2022 colorectal cancer data
+This Wiki page describes transferring annotation from **three random adult donors** from the Gut Cell Atlas dataset to Joanito-2022 colorectal cancer data
 
 ## Preparation of Gut Cell Atlas Data
 Gut Cell Atlas data were first filtered by such parameters:
