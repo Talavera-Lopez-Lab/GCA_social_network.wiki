@@ -16,7 +16,7 @@ Gut Cell Atlas data were first filtered by such parameters:
 * Filtering by gene number (deleting cells with less than 200 and more than 5000 genes)
 * Filtering by counts number (deleting cells with more than 50000 genes)
 
-## Three donors' data description
+## Gut Cell Atlas data description
 Cell types in the dataset
 ![GCA_cell_types](https://user-images.githubusercontent.com/103033237/205052765-be74bf32-3be4-4907-9b4e-dd3f51b36168.png)
 
