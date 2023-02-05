@@ -1,6 +1,6 @@
 Here is a protocol describing identifying the stem cells in the colorectal cancer data.
 
-**The protocol has four main steps:**
+**The protocol has four main steps:**   
 **1. Data preprocessing** - cleaning and normalising the single-cell RNA-seq data and performing any necessary quality control measures.
 **2. Reference map creation ** - Identification and curating a set of genes and gene programs that are known to be associated with stem cells in the colorectal cancer tissue. This set of genes will serve as the reference map for the expiMap analysis.
 **3. expiMap analysis** - Using the expiMap algorithm to map the gene expression patterns in the single cell RNA-seq data onto the reference map. This will generate a set of weights for each reference map, indicating the strength of association between each reference map and the observed gene expression patterns.
