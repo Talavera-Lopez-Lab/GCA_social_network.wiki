@@ -124,7 +124,8 @@ query_reference.obs['condition_joint'][query_reference.obs['condition_joint'].as
 
 sc.pl.umap(query_reference, color=['study', 'cell_type'], frameon=False, wspace=0.6)  
 
-sc.pl.umap(query_reference, color='condition_joint', frameon=False, wspace=0.6)``` 
+sc.pl.umap(query_reference, color='condition_joint', frameon=False, wspace=0.6) 
+```
 
 ## References:  
 1. [The paper](https://www.biorxiv.org/content/10.1101/2022.02.05.479217v1.full.pdf)  
