@@ -1,4 +1,4 @@
-Here is a protocol describing identifying the stem cells in the colorectal cancer data.
+Here is a protocol describing identifying the stem cells in the colorectal cancer data. 
 
 ## **The protocol has four main steps:**  
 **1. Data preprocessing** - cleaning and normalising the single-cell RNA-seq data and performing any necessary quality control measures.  
