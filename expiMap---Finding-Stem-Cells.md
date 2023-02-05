@@ -130,5 +130,5 @@ sc.pl.umap(query_reference, color='condition_joint', frameon=False, wspace=0.6)
 ## References:  
 1. [The paper](https://www.biorxiv.org/content/10.1101/2022.02.05.479217v1.full.pdf)  
 2. [The code](https://scarches.readthedocs.io/en/latest/api/models.html#expimap)  
-3. [The tutorial] (https://github.com/theislab/scarches/blob/master/notebooks/expimap_surgery_pipeline_basic.ipynb)
+3. [The tutorial](https://github.com/theislab/scarches/blob/master/notebooks/expimap_surgery_pipeline_basic.ipynb)
 
