@@ -1,8 +1,8 @@
 This Wiki page intends to describe the preparation process of the cells reference map.
 
 ## Input Dataset Description and Preprocessing
-The input dataset consists of cells from Gut Cell Atlas, Wang-2022 stem cells (adult), and healthy and non-inflamed stem cells from Smillie dataset (adult).  
-The Gut Cell Atlas dataset was initially processed by the following script in order to eliminate disease and poor-quality cells:  
+The input dataset consists of cells from Gut Cell Atlas, Wang-2022 stem cells (adult), and healthy and non-inflamed stem cells from the Smillie dataset (adult).  
+The following script initially processed the Gut Cell Atlas dataset to eliminate disease and poor-quality cells:  
 ```
 #Remove Pediatric Crohn Disease
 control_ad_clean = control_ad[~control_ad.obs['Diagnosis'].isin(['Pediatric Crohn Disease']),:]. 
@@ -17,11 +17,11 @@ control_ad_clean = control_ad_clean[control_ad_clean.obs.n_genes_by_counts > 200
 #Filtering by counts  
 control_ad_clean = control_ad_clean[control_ad_clean.obs.total_counts < 50000, :]  
 ```
-## Cell types visualization  
+## Cell types visualisation  
 Cell types from all donors:
 ![All_donors_cell_types](https://user-images.githubusercontent.com/103033237/219064302-cf7878a4-5b7c-4ae9-9bba-98ea68f496f0.png)
 
-Considering the difference between cell types availability in adult, fetal, and pediatric data, I decided to split dataset by the donors age and visualise each age group separately.
+Considering the difference between cell types availability in adult, fetal, and pediatric data, I decided to split the dataset by the donor's age and visualise each age group separately.
 
 Adult cell types: 
 ![Adult_cell_types](https://user-images.githubusercontent.com/103033237/219064548-4a0e2718-2771-4e72-a372-0985a7d8ce74.png)
@@ -40,12 +40,12 @@ The adult dataset was subset by such parameters: Epithelial cell - 10,000; Plasm
 Adult dataset after Geosketch subset:
 ![Adult_after_gs](https://user-images.githubusercontent.com/103033237/219085042-44881314-5b6a-48a8-958a-ed6d96aad432.png)
 
-The fetal dataset was subset by such parameters: Epithelial cell - 10,000; Mesenchymal cells - 10,000; Neuronal - 9000. And other cell types were left in their initial quantity.
+The fetal dataset was subset by parameters: Epithelial cell - 10,000; Mesenchymal cells - 10,000; Neuronal - 9000. And other cell types were left in their initial quantity.
 
 Fetal dataset after Geosketch subset:
 ![Fetal_after_gs](https://user-images.githubusercontent.com/103033237/219085275-d2dbc520-352a-41f8-9047-fda950f16250.png)
 
-The pediatric dataset was lest in its initial condition. 
+The pediatric dataset was left in its initial condition. 
 
 All three datasets together:
 ![Final_reference](https://user-images.githubusercontent.com/103033237/219086017-ec27abf3-6cfb-4b9c-9cd3-018453d7042b.png)
