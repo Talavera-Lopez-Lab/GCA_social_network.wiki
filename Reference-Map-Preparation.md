@@ -1,6 +1,6 @@
 This Wiki page intends to describe the preparation process of the cells reference map.
 
-### Input Dataset Description and Preprocessing
+## Input Dataset Description and Preprocessing
 The input dataset consists of cells from Gut Cell Atlas, Wang-2022 stem cells (adult), and healthy and non-inflamed stem cells from Smillie dataset (adult).  
 The Gut Cell Atlas dataset was initially processed by the following script in order to eliminate disease and poor-quality cells:  
 ```
@@ -17,7 +17,7 @@ control_ad_clean = control_ad_clean[control_ad_clean.obs.n_genes_by_counts > 200
 #Filtering by counts  
 control_ad_clean = control_ad_clean[control_ad_clean.obs.total_counts < 50000, :]  
 ```
-### Cell types visualization  
+## Cell types visualization  
 Cell types from all donors:
 ![All_donors_cell_types](https://user-images.githubusercontent.com/103033237/219064302-cf7878a4-5b7c-4ae9-9bba-98ea68f496f0.png)
 
@@ -32,15 +32,19 @@ Fetal cell types:
 Pediatric cell types:
 ![Pediatric_cell_types](https://user-images.githubusercontent.com/103033237/219064711-964832de-118e-4b8b-8138-429e0afc179b.png)
 
-### Data subset with Geosketch:
-10,000 cells were used for Geosketch in each dataset.
+## Data subset with Geosketch:
+
+### Adult data set  
+The adult dataset was subset by such parameters: Epithelial cell - 10,000; Plasma cells - 10,000. And other cell types were left in their initial quantity.
 
 Adult dataset after Geosketch subset:
-![Adult_after_gs](https://user-images.githubusercontent.com/103033237/219067978-c14052e5-6d97-4e67-ab0b-eb1635edff1f.png)
+![Adult_after_gs](https://user-images.githubusercontent.com/103033237/219085042-44881314-5b6a-48a8-958a-ed6d96aad432.png)
+
+The fetal dataset was subset by such parameters: Epithelial cell - 10,000; Mesenchymal cells - 10,000; Neuronal - 9000. And other cell types were left in their initial quantity.
 
 Fetal dataset after Geosketch subset:
-![Fetal_after_gs](https://user-images.githubusercontent.com/103033237/219068143-c6a67cda-88e5-4f21-9296-91917d002800.png)
+![Fetal_after_gs](https://user-images.githubusercontent.com/103033237/219085275-d2dbc520-352a-41f8-9047-fda950f16250.png)
 
-Pediatric dataset after Geosketch subset:
-![Pediatric_after_gs](https://user-images.githubusercontent.com/103033237/219068362-5faaaf89-e45e-4c10-add9-c9a080f701c9.png)
+The pediatric dataset was lest in its initial condition. 
 
+All three datasets together:
