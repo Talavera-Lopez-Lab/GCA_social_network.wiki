@@ -88,6 +88,8 @@ The results of the scANVI model (longer training):
 4. Diagnosis (adult, fetal, pediatric, non-inflamed adult)  
 5. Study (Gut Cell Atlas, Wang, Smillie)  
 
+## Model validation
+
 Comparing original cell types and predicted cell types:  
 | Cell Type       | Original Cell Number | Predicted cell label (short training) | Predicted cell label (long training)  |
 |:----------------|:---------------------|:--------------------------------------|:--------------------------------------|
@@ -102,9 +104,13 @@ Comparing original cell types and predicted cell types:
 |Stem Cell        |2,508                 |NA                                     |NA                                     |
 |Red blood cells  |1,346                 |1,435                                  |1,325                                  |
 
+I also prepared heatmaps for models validation:  
 
+Shorter training:  
+![Model_100_validation](https://user-images.githubusercontent.com/103033237/219631911-cc0be8ef-170d-495f-aef3-b4e661e038fd.png)
 
-
+Longer training:  
+![Model_150_validation](https://user-images.githubusercontent.com/103033237/219632024-ca6534d3-f596-4c34-8e54-30100c466030.png)
 
   
 
