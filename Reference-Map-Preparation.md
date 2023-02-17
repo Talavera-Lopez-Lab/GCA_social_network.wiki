@@ -112,5 +112,7 @@ Shorter training:
 Longer training:  
 ![Model_150_validation](https://user-images.githubusercontent.com/103033237/219632024-ca6534d3-f596-4c34-8e54-30100c466030.png)
 
-  
+Models accuracy:  
+Shorter training - Acc: 0.8625820359026147  
+Longer training - Acc: 0.8694513353566413
 
