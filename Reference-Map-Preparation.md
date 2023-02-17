@@ -91,16 +91,16 @@ The results of the scANVI model (longer training):
 Comparing original cell types and predicted cell types:  
 | Cell Type       | Original Cell Number | Predicted cell label (short training) | Predicted cell label (long training)  |
 |:----------------|:---------------------|:--------------------------------------|:--------------------------------------|
-|Mesenchymal      |155794                |155469                                 |155760                                 |
-|Epithelial       |129929                |101610                                 |104018                                 |
-|Neuronal         |17594                 |17721                                  |17671                                  |
-|T cells          |17394                 |17417                                  |17413                                  |
-|Plasma cells     |16445                 |47136                                  |44713                                  |
-|Endothelial      |13082                 |13184                                  |13167                                  |
-|B cells          |11381                 |11465                                  |11384                                  |
-|Myeloid          |9820                  |9856                                   |9842                                   |
-|Stem Cell        |2508                  |NA                                     |NA                                     |
-|Red blood cells  |1346                  |1435                                   |1325                                   |
+|Mesenchymal      |155,794               |155,469                                |155,760                                |
+|Epithelial       |129,929               |101,610                                |104,018                                |
+|Neuronal         |17,594                |17,721                                 |17,671                                 |
+|T cells          |17,394                |17,417                                 |17,413                                 |
+|Plasma cells     |16,445                |47,136                                 |44,713                                 |
+|Endothelial      |13,082                |13,184                                 |13,167                                 |
+|B cells          |11,381                |11,465                                 |11,384                                 |
+|Myeloid          |9,820                 |9,856                                  |9,842                                  |
+|Stem Cell        |2,508                 |NA                                     |NA                                     |
+|Red blood cells  |1,346                 |1,435                                  |1,325                                  |
 
 
 
