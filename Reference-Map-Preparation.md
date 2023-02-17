@@ -50,7 +50,7 @@ The pediatric dataset was left in its initial condition.
 All three datasets together:
 ![Final_reference](https://user-images.githubusercontent.com/103033237/219086017-ec27abf3-6cfb-4b9c-9cd3-018453d7042b.png)
 
-### Transferring labels from the reference dataset to the rest of the Gut Cell Atlas dataset
+## Transferring labels from the reference dataset to the rest of the Gut Cell Atlas dataset
 
 For label transferring, the scANVI model was used. The used parameters are:
 ``` 
