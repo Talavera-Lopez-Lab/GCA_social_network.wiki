@@ -50,3 +50,32 @@ The pediatric dataset was left in its initial condition.
 All three datasets together:
 ![Final_reference](https://user-images.githubusercontent.com/103033237/219086017-ec27abf3-6cfb-4b9c-9cd3-018453d7042b.png)
 
+### Transferring labels from the reference dataset to the rest of the Gut Cell Atlas dataset
+
+For label transferring, the scANVI model was used. The used parameters are:
+``` 
+scvi.model.SCVI.setup_anndata(adata, batch_key = 'Sample_ID', labels_key = "seed_labels", layer = 'counts')  
+scvi_model = scvi.model.SCVI(adata, n_latent = 50, n_layers = 3, dispersion = 'gene-batch', gene_likelihood = 'nb')  
+scvi_model.train(100)  
+
+scanvi_model = scvi.model.SCANVI.from_scvi_model(scvi_model, 'Unknown')  
+scanvi_model.train(25)  
+```
+
+The results of the scANVI model:  
+![UMAP_scANVI](https://user-images.githubusercontent.com/103033237/219612105-b5f1bec0-ecbd-4c47-924d-c14358314747.png)
+1. C-scANVI - predicted labels  
+2. Original labels  
+3. Datsets (reference or query)  
+4. Diagnosis (adult, fetal, pediatric, non-inflamed adult)  
+5. Study (Gut Cell Atlas, Wang, Smillie)  
+
+
+
+
+
+
+
+
+  
+
