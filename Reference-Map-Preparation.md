@@ -70,8 +70,37 @@ The results of the scANVI model:
 4. Diagnosis (adult, fetal, pediatric, non-inflamed adult)  
 5. Study (Gut Cell Atlas, Wang, Smillie)  
 
+Additionally, the second model was trained a little longer with such parameters:
+``` 
+scvi.model.SCVI.setup_anndata(adata, batch_key = 'Sample_ID', labels_key = "seed_labels", layer = 'counts')  
+scvi_model = scvi.model.SCVI(adata, n_latent = 50, n_layers = 3, dispersion = 'gene-batch', gene_likelihood = 'nb')  
+scvi_model.train(150)  
 
+scanvi_model = scvi.model.SCANVI.from_scvi_model(scvi_model, 'Unknown')  
+scanvi_model.train(50)  
+```
 
+The results of the scANVI model (longer training):  
+![UMAP_after_scanvi_150](https://user-images.githubusercontent.com/103033237/219618851-079dd736-8c7e-4a5a-ad2f-89d01074d96b.png)
+1. C-scANVI - predicted labels  
+2. Original labels  
+3. Datsets (reference or query)  
+4. Diagnosis (adult, fetal, pediatric, non-inflamed adult)  
+5. Study (Gut Cell Atlas, Wang, Smillie)  
+
+Comparing original cell types and predicted cell types:  
+| Cell Type       | Original Cell Number | Predicted cell label (short training) | Predicted cell label (long training)  |
+|:----------------|:---------------------|:--------------------------------------|:--------------------------------------|
+|Mesenchymal      |155794                |155469                                 |155760                                 |
+|Epithelial       |129929                |101610                                 |104018                                 |
+|Neuronal         |17594                 |17721                                  |17671                                  |
+|T cells          |17394                 |17417                                  |17413                                  |
+|Plasma cells     |16445                 |47136                                  |44713                                  |
+|Endothelial      |13082                 |13184                                  |13167                                  |
+|B cells          |11381                 |11465                                  |11384                                  |
+|Myeloid          |9820                  |9856                                   |9842                                   |
+|Stem Cell        |2508                  |NA                                     |NA                                     |
+|Red blood cells  |1346                  |1435                                   |1325                                   |
 
 
 
