@@ -20,8 +20,28 @@ control_ad_clean = control_ad_clean[control_ad_clean.obs.total_counts < 50000, :
 
 After that, only Epithelial (including the Stem cells) were filtered for further analysis. 
 
+Stem Cells from Wang and Smillie dataset were renamed into 'Epithelial' in the 'CellType' column and "Stem Cell" into 'Integrated_05' column (column with cell states).
+
+All epithelial cell states:
+![Epithelial_cells_all_states](https://user-images.githubusercontent.com/103033237/220728703-f72b69a7-fd50-4863-b935-34c49e7b51be.png)
+
+Then "I cells (CCK+)", "D cells (SST+)", "L cells (PYY+)", "K cells (GIP+)", "EC cells (NPW+)", "β cells (INS+)", "N cells (NTS+)" were renamed into 'Minor_enteroendocrine_cells' because the abundance of these cell states are low (less than 200 cells).
+
+2 Germ cells were deleted.
+
+All epithelial cell states after preprocessing:
+![Epithelial_cells_all_donors](https://user-images.githubusercontent.com/103033237/220729451-a7ca49a1-1e99-42fe-a403-77360e640889.png)
+
 ## Reference and query datasets description:
 
+The dataset was subset with Geosketch. 
+TA (transit-amplifying cells), Enterocytes and Colonocytes were subset to 10,000 cells.
+
+Final reference dataset:
+![Reference_epithelial_after_gs](https://user-images.githubusercontent.com/103033237/220729884-3fef08d6-dff1-4f79-9eb8-4250c5c2ed71.png)
+
+Query dataset:
+![Query_epithelial](https://user-images.githubusercontent.com/103033237/220729989-61d064b3-1bff-450f-b105-3dcfde0b6579.png)
 
 ## Transferring labels from the reference dataset to the rest of the Gut Cell Atlas epithelial cells dataset:
 For label transferring, the scANVI model was used. The used parameters are:
