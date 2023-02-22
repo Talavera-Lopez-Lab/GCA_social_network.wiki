@@ -135,8 +135,30 @@ scanvi_model = scvi.model.SCANVI.from_scvi_model(scvi_model, 'Unknown')
 scanvi_model.train(25)  
 ```
 The results of the scANVI model:
+![UMAP_scanvi_less_plasma](https://user-images.githubusercontent.com/103033237/220712098-0538a895-0bc6-4be3-8934-c8df96bc4e4f.png)
 1. C-scANVI - predicted labels  
 2. Original labels  
 3. Datsets (reference or query)  
 4. Diagnosis (adult, fetal, pediatric, non-inflamed adult)  
 5. Study (Gut Cell Atlas, Wang, Smillie)
+
+## Model validation
+
+Comparing original cell types and predicted cell types:  
+| Cell Type       | Original Cell Number | Predicted cell label |
+|:----------------|:---------------------|:---------------------|
+|Mesenchymal      |155,794               |155,759               |
+|Epithelial       |129,929               |136,185               |
+|Neuronal         |17,594                |17,622                |
+|T cells          |17,394                |17,377                |
+|Plasma cells     |16,445                |12,613                |
+|Endothelial      |13,082                |13,121                |
+|B cells          |11,381                |11,413                |
+|Myeloid          |9,820                 |9,836                 |
+|Stem Cell        |2,508                 |NA                    |
+|Red blood cells  |1,346                 |1,367                 |
+
+Heatmaps for model validation:
+![UMAP_scanvi_less_plasma](https://user-images.githubusercontent.com/103033237/220713015-7773d575-cd90-45c3-b527-95d204907bf6.png)
+
+Models accuracy: 0.9348429094067835
