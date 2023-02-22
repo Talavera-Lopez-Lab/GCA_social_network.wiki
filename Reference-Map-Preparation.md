@@ -116,3 +116,27 @@ Models accuracy:
 Shorter training - Acc: 0.8625820359026147  
 Longer training - Acc: 0.8694513353566413
 
+# Model 2 - the same model but with modified reference dataset
+For the second model, the reference dataset was modified in order to achieve greater accuracy. The number of plasma cells was reduced from 10,000 to 2,000. The data subset was performed with GeoSketch. 
+
+Cell types abundance in the reference dataset (all donors age):
+![Reference_all_donors_2_less_plasma](https://user-images.githubusercontent.com/103033237/220599424-956d6020-8198-4ed7-a576-4dc80727af17.png)
+
+Query dataset:
+![Query_2_less_plasma](https://user-images.githubusercontent.com/103033237/220600102-6a8828f8-3f70-4545-beda-21a6fd2eab43.png)
+
+For label transferring, the scANVI model was used. The used parameters are:
+``` 
+scvi.model.SCVI.setup_anndata(adata, batch_key = 'Sample_ID', labels_key = "seed_labels", layer = 'counts')  
+scvi_model = scvi.model.SCVI(adata, n_latent = 50, n_layers = 3, dispersion = 'gene-batch', gene_likelihood = 'nb')  
+scvi_model.train(100)  
+
+scanvi_model = scvi.model.SCANVI.from_scvi_model(scvi_model, 'Unknown')  
+scanvi_model.train(25)  
+```
+The results of the scANVI model:
+1. C-scANVI - predicted labels  
+2. Original labels  
+3. Datsets (reference or query)  
+4. Diagnosis (adult, fetal, pediatric, non-inflamed adult)  
+5. Study (Gut Cell Atlas, Wang, Smillie)
