@@ -91,3 +91,55 @@ Heatmaps for model validation:
 ![scanvi_validation_heatmap_epithelial](https://user-images.githubusercontent.com/103033237/220719980-263b3ea2-ea86-48f9-8688-d3cef614eddd.png)
 
 Models accuracy: 0.04246611545286367
+
+# Changing the number of highly variable genes
+
+All parameters remained the same, except for the batch key that was changed from sample id to donor id. 
+Epithelial cells Batch key
+![Epithelial_cells_Batch_key](https://user-images.githubusercontent.com/103033237/223070277-6dfd6e04-9270-4726-9a3c-74ca644ead6c.png)
+
+### 3000 HVGs
+
+UMAP with epithelial cells transferring with 3000 HVGs. 
+![Epithelial_cells_UMAP_HGV_3K](https://user-images.githubusercontent.com/103033237/223070526-57cc04ff-b31e-4899-ad75-199fe780ccf3.png)
+1. C-scANVI - predicted labels  
+2. Original labels (Cell States) 
+3. Cell Types
+4. Datsets (reference or query)
+5. Diagnosis (adult, fetal, pediatric, non-inflamed adult) 
+6. Study (Gut Cell Atlas, Wang, Smillie) 
+7. Donor ID
+
+Validation Heatmap:
+![Epithelial_cells_Heatmap_HGV_3K](https://user-images.githubusercontent.com/103033237/223071168-7d40fe39-1353-4166-bb74-c6f02f66c872.png)
+
+### 5000 HVGs
+
+UMAP with epithelial cells transferring with 5000 HVGs. 
+![Epithelial_cells_UMAP_HGV_5K](https://user-images.githubusercontent.com/103033237/223071495-5acea460-a8f9-40d3-a6f6-686bcdbf79a2.png)
+1. C-scANVI - predicted labels  
+2. Original labels (Cell States) 
+3. Cell Types
+4. Datsets (reference or query)
+5. Diagnosis (adult, fetal, pediatric, non-inflamed adult) 
+6. Study (Gut Cell Atlas, Wang, Smillie) 
+7. Donor ID
+
+Validation Heatmap:
+![Epithelial_cells_Heatmap_HGV_5K](https://user-images.githubusercontent.com/103033237/223071425-d15f5e06-5e6c-4e34-90b3-4ba541b73294.png)
+
+### 7000 HVGs
+
+UMAP with epithelial cells transferring with 7000 HVGs. 
+![Epithelial_cells_UMAP_HGV_7K](https://user-images.githubusercontent.com/103033237/223071685-cccb3247-8474-456e-abd0-ab3a98434c9a.png)
+1. C-scANVI - predicted labels  
+2. Original labels (Cell States) 
+3. Cell Types
+4. Datsets (reference or query)
+5. Diagnosis (adult, fetal, pediatric, non-inflamed adult) 
+6. Study (Gut Cell Atlas, Wang, Smillie) 
+7. Donor ID
+
+Validation Heatmap:
+![Epithelial_cells_Heatmap_HGV_7K](https://user-images.githubusercontent.com/103033237/223071644-c871e26b-5c15-4bd6-bc2d-e13e2542b245.png)
+
