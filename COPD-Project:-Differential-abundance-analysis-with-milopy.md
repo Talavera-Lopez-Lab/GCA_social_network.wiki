@@ -5,18 +5,18 @@ This Wiki page describes the differential abundance testing on single-cell data 
 **Date:** 30th March 2023
 
 ## Data description:
-The input anndata file was prepared by Dr Carlos Talavera-López and contained cells from the four groups of patients healthy_control, COPD_control, healthy_iav, and COPD_iav. Additionally, the data has cell types based on the SCANVI prediction and leiden clustering. Furthermore, the column with samples were created by merging donor and patient's group columns.
+The input anndata file was prepared by Dr Carlos Talavera-López and contained cells from the four groups of patients healthy_control, COPD_control, healthy_iav, and COPD_iav. Additionally, the data has cell types based on the SCANVI prediction and leiden clustering. Furthermore, the column with samples were created by merging donor and patient's group columns.  
 
 ## Goal of the task
 
-The goal was to analyse the change in the cell types among 4 different conditions: healthy_control, COPD_control, healthy_iav, and COPD_iav. To perform this task all analysis was performed by pairwise comparisons between each pair of groups. This resulted in a total of six comparisons:
+The goal was to analyse the change in the cell types among 4 different conditions: healthy_control, COPD_control, healthy_iav, and COPD_iav. To perform this task all analysis was performed by pairwise comparisons between each pair of groups. This resulted in a total of six comparisons:  
 
-Healthy control vs. COPD
-Healthy control vs. Influenza-infected
-Healthy control vs. COPD+influenza
-COPD vs. Influenza-infected
-COPD vs. COPD+influenza
-Influenza-infected vs. COPD+influenza
+Healthy control vs. COPD  
+Healthy control vs. Influenza-infected  
+Healthy control vs. COPD+influenza  
+COPD vs. Influenza-infected  
+COPD vs. COPD+influenza  
+Influenza-infected vs. COPD+influenza  
 
 ## General Pipeline Description  
 
