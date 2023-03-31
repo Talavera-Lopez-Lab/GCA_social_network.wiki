@@ -69,7 +69,7 @@ Embedding with neighborhood graph:
 Violin plots for differential abundance results by cell type:  
 ![opt3](https://user-images.githubusercontent.com/103033237/229139027-ec20a13b-9374-40aa-b822-7c78e7570a63.png)
 
-Number of neighbours with FDR < 0.05 & p-value < 0.05 & logFC > 0.5 -- 374 cells  
+Number of neighbours with FDR < 0.1 & p-value < 0.05 & logFC > 0.5 -- 374 cells  
 
 2. The **second set of parameters**:  
 number of neighbors (k) = 20  
@@ -89,7 +89,7 @@ Embedding with neighborhood graph:
 Violin plots for differential abundance results by cell type:  
 ![opt24](https://user-images.githubusercontent.com/103033237/229139663-ce4d9312-5061-4b42-9637-931906f4b974.png)
 
-Number of neighbours with FDR < 0.05 & p-value < 0.05 & logFC > 0.5 -- 417 cells  
+Number of neighbours with FDR < 0.1 & p-value < 0.05 & logFC > 0.5 -- 417 cells  
 
 3. The **third set of parameters**:  
 number of neighbors (k) = 30  
@@ -109,7 +109,7 @@ Embedding with neighborhood graph:
 Violin plots for differential abundance results by cell type:  
 ![opt34](https://user-images.githubusercontent.com/103033237/229140565-f8531b76-465c-42f6-8004-26297228b1f1.png)
 
-Number of neighbours with FDR < 0.05 & p-value < 0.05 & logFC > 0.5 -- 1200 cells  
+Number of neighbours with FDR < 0.1 & p-value < 0.05 & logFC > 0.5 -- 1200 cells  
 
 ## Results of the Analysis:
 **Healthy control vs. COPD control**
